@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* Animated Gradient Background */
+/* Subtle Greyish Gradient Background */
+body {
+  background: linear-gradient(-45deg, #2d2d2d, #3a3a3a, #2f2f2f, #404040);
+  background-size: 400% 400%;
+  animation: gradientMove 20s ease infinite;
+  color: white;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Smooth scrolling for navbar links */
+html {
+  scroll-behavior: smooth;
+}
